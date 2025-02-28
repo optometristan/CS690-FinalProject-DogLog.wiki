@@ -19,9 +19,11 @@ The DogLog is a computer program designed to help pet owners efficiently manage 
     * [FR6: Manage Pet Supply Inventory](https://github.com/optometristan/CS690-FinalProject-DogLog/issues/6)
 
 ### Remaining Requirements
+* Functional Requirements
     * [FR1: Enter Pet's Name at Setup](https://github.com/optometristan/CS690-FinalProject-DogLog/issues/1)
     * [FR7: User Interface and Notifications](https://github.com/optometristan/CS690-FinalProject-DogLog/issues/7)
     * [FR8: Reporting and Analysis](https://github.com/optometristan/CS690-FinalProject-DogLog/issues/8)
+* Nonfunctional Requirements
     * [NFR1: Usability](https://github.com/optometristan/CS690-FinalProject-DogLog/issues/9)
     * [NFR2: Reliability](https://github.com/optometristan/CS690-FinalProject-DogLog/issues/10)
     * [NFR3: Performance](https://github.com/optometristan/CS690-FinalProject-DogLog/issues/11)
