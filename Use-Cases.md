@@ -2,7 +2,7 @@
 * **ID:** UC1
 * **Description:** Pet owner wants to ensure pet receives flea medication on time.
 * **Actor:** Pet Owner
-* **Preconditions:** Pet is registered in the Dog Log.
+* **Preconditions:** Pet is registered in the Dog Log.  Frequency of flea medication is set in settings.
 * **Trigger:** Pet owner remembers or is alerted that it's time to give pet flea medicine.
 * **Flow:**
 1. Pet Owner opens the Dog Log app.
@@ -16,7 +16,7 @@
 * **ID:** UC2
 * **Description:** Pet owner wants to remember to schedule pet's annual vet/vaccination appointment.
 * **Actor:** Pet Owner
-* **Preconditions:** Pet is registered in the Dog Log.
+* **Preconditions:** Pet is registered in the Dog Log.  Frequency of vet appointment is set in settings.
 * **Trigger:** Pet owner receives a notification from vet about upcoming vaccination.
 * **Flow:**
 1. Pet owner opens the Dog Log app.
@@ -30,7 +30,7 @@
 * **ID:** UC3
 * **Description:** Pet owner wants to log pet's meals to monitor eating patterns.
 * **Actor:** Pet Owner
-* **Preconditions:** Pet is registered in the Dog Log.
+* **Preconditions:** Pet is registered in the Dog Log.  Frequency of meals are set in settings.
 * **Trigger:** Pet owner wants to log pet's meals or check eating history.
 * **Flow:**
 1. Pet owner opens the Dog Log app.
@@ -44,7 +44,7 @@
 * **ID:** UC4
 * **Description:** Pet owner wants to track pet's daily exercise to ensure pet gets enough physical activity.
 * **Actor:** Pet Owner
-* **Preconditions:** Pet is registered in the Dog Log.
+* **Preconditions:** Pet is registered in the Dog Log.  Frequency of exercise is set in settings.
 * **Trigger:** Pet owner wants to log pet's exercise or check activity history.
 * **Flow:**
 1. Pet owner opens the Dog Log app.
