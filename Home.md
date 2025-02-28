@@ -28,3 +28,6 @@ The DogLog is a computer program designed to help pet owners efficiently manage 
     * [NFR2: Reliability](https://github.com/optometristan/CS690-FinalProject-DogLog/issues/10)
     * [NFR3: Performance](https://github.com/optometristan/CS690-FinalProject-DogLog/issues/11)
     * [NFR4: Availability](https://github.com/optometristan/CS690-FinalProject-DogLog/issues/12)
+
+### Constraints
+Use dotnet version 8 and produce a console project as the user interface.
