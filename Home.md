@@ -1,12 +1,13 @@
 Welcome to the CS690-FinalProject-DogLog wiki AKA DogLog!
 
-### [Scenario](https://github.com/optometristan/CS690-FinalProject-DogLog/wiki/Scenario:-A-Day-in-the-Life-of-Liam)
-A Day in the Life of Liam
+### Scenario
+A Day in the Life of Liam. [See Scenario Page for full scenario](https://github.com/optometristan/CS690-FinalProject-DogLog/wiki/Scenario:-A-Day-in-the-Life-of-Liam)
 
 ### Business Requirement
 The DogLog is a computer program designed to help pet owners efficiently manage and track their pet's health-related activities, meals, and exercise. This system will provide a comprehensive and centralized platform to record and access vital information about their pets, ensuring their well-being and making pet care more manageable.
 
-### [Use Cases](https://github.com/optometristan/CS690-FinalProject-DogLog/wiki/Use-Cases)
+### Use Cases
+[See Use Cases Page for full descriptions](https://github.com/optometristan/CS690-FinalProject-DogLog/wiki/Use-Cases)
 * UC1: Track Flea Medication Administration
     * [FR2: Log Medication Administration](https://github.com/optometristan/CS690-FinalProject-DogLog/issues/2)
 * UC2: Schedule Vet Appointment Reminder
@@ -32,4 +33,5 @@ The DogLog is a computer program designed to help pet owners efficiently manage 
 ### Constraints
 Use dotnet version 8 and produce a console project as the user interface.
 
-### [Prototype](https://github.com/optometristan/CS690-FinalProject-DogLog/wiki/Prototype)
+### Prototype
+[See Prototype Page](https://github.com/optometristan/CS690-FinalProject-DogLog/wiki/Prototype)
