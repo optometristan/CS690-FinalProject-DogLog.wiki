@@ -1,1 +1,1 @@
-[Prototype](https://excalidraw.com/#json=4F4Jyz0BTO-Tj4VgPBA-4,7DScnPektDGR1h4AYoJTwQ)
+![Prototype](https://github.com/user-attachments/assets/d88a5850-c031-4987-a333-96d399b62095)
