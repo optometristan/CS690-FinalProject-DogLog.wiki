@@ -1,1 +1,1 @@
-![Domain Model designed in Visual Paradigm Online](https://online.visual-paradigm.com/app/diagrams/#diagram:proj=0&type=ClassDiagram&width=11&height=8.5&unit=inch)
+![Domain_Model](https://github.com/user-attachments/assets/5d3a3978-6db6-48c6-816b-febbe5ad3257)
