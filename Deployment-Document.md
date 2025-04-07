@@ -21,3 +21,5 @@
     ```bash
     dotnet DogLogProject.dll
     ```
+## Note:
+Ensure you have the required dependencies installed (e.g., [.NET runtime](https://dotnet.microsoft.com/en-us/download)) for the application to run correctly.
