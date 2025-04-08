@@ -17,7 +17,7 @@
     cd path-to-extracted-folder
     ```
     Replace `path-to-extracted-folder` with the actual path to the folder.
-3. Run the application by executing the main executable file. For instance:
+3. Run the application by executing the main executable file. For example:
     ```bash
     dotnet DogLog.dll
     ```
