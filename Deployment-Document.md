@@ -19,7 +19,7 @@
     Replace `path-to-extracted-folder` with the actual path to the folder.
 3. Run the application by executing the main executable file. For instance:
     ```bash
-    dotnet DogLogProject.dll
+    dotnet DogLog.dll
     ```
 ## Note:
 Ensure you have the required dependencies installed (e.g., [.NET runtime](https://dotnet.microsoft.com/en-us/download)) for the application to run correctly.
