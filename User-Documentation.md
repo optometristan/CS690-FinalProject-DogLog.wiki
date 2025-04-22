@@ -22,16 +22,14 @@
 <img width="224" alt="VetMenu" src="https://github.com/user-attachments/assets/3ffc8fca-b871-479e-8de8-16302e784445" />
     
     1. The most recent appointment history will show at the top of the page.
-    2. Selecting `Schedule Appointment` will allow the user to select a month...
-<img width="245" alt="VetMonth" src="https://github.com/user-attachments/assets/4d9171f4-1dbe-4873-aa4e-3eb55beefc2c" />
+    2. Selecting `Schedule Appointment` will allow the user to select a date, time, and detail of the next appointment.
+<img width="413" alt="NewVetDateall" src="https://github.com/user-attachments/assets/6d21b0a3-a314-4145-8b4d-928e15bdb5a5" />
 
-    3. As well as day and time of the next appointment.
-<img width="239" alt="VetDayHourMin" src="https://github.com/user-attachments/assets/b2e7f3d3-f8d9-4bd7-9a3b-1b4a09614cfc" />
 
-    4. Selecting `View History` shows the history of all scheduled vet appointments.
+    3. Selecting `View History` shows the history of all scheduled vet appointments.
 <img width="262" alt="VetHist" src="https://github.com/user-attachments/assets/0df38cc8-ba2f-4659-a78d-eb7abffe67bc" />
 
-    5. Selecting `Back` takes the user back to the main menu.
+    4. Selecting `Back` takes the user back to the main menu.
 
 * Selecting `Log and Track Meals` takes the user to the **Log and Track Meals Menu.**
 <img width="198" alt="MealMenu" src="https://github.com/user-attachments/assets/6604b4fd-85d9-4f5b-be6e-48e2efaee0f8" />
